@@ -1,5 +1,4 @@
 import express from "express";
-import cors from "cors";
 import "dotenv/config";
 import { initDb } from "./db.js";
 import counsellingRoutes from "./routes/counselling.js";
@@ -9,7 +8,6 @@ import applyRoutes from "./routes/apply.js";
 const app = express();
 const PORT = process.env.PORT || 3001;
 
-app.use(cors({ origin: process.env.CORS_ORIGIN?.split(",") || ["http://localhost:5173"] }));
 app.use(express.json());
 
 app.use("/api/counselling", counsellingRoutes);
