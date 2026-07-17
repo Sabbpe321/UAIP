@@ -7,4 +7,10 @@ export default defineConfig({
   build: {
     chunkSizeWarningLimit: 700,
   },
+  server: {
+    host: '0.0.0.0',
+    port: 9003,
+    open: false,
+    allowedHosts: ['www.uaip.co.in', 'uaip.co.in'],
+  },
 })
